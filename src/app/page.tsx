@@ -81,7 +81,7 @@ export default async function Home() {
 
           {/* 카테고리 중간 광고 */}
           {secondHalfCategories.length > 0 && (
-            <AdUnit adSlot="8294951272" className="mb-12" />
+            <AdUnit adSlot="2326647252" className="mb-12" />
           )}
 
           {/* 카테고리별 미리보기 - 후반부 */}

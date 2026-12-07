@@ -85,7 +85,7 @@ export default async function EnHome() {
           })}
 
           {secondHalfCategories.length > 0 && (
-            <AdUnit adSlot="8294951272" className="mb-12" />
+            <AdUnit adSlot="2326647252" className="mb-12" />
           )}
 
           {secondHalfCategories.map((category) => {

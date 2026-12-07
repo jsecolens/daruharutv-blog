@@ -34,7 +34,7 @@ export default function ToolPageShell({
 
       {tool}
 
-      <AdUnit adSlot="8294951272" className="my-10" />
+      <AdUnit adSlot="2326647252" className="my-10" />
 
       <article className="prose">{guide}</article>
 
