@@ -164,7 +164,7 @@ export default async function EnPostPage({ params }: Props) {
               className="prose prose-lg max-w-none mb-8 prose-headings:text-gray-900 prose-p:text-gray-700 prose-p:leading-relaxed prose-li:text-gray-700 prose-strong:text-gray-900"
               dangerouslySetInnerHTML={{ __html: firstPart }}
             />
-            <AdUnit adSlot="2326647252" adLayout="in-article" className="my-8" />
+            <AdUnit adSlot="8294951272" className="my-8" />
             <div
               className="prose prose-lg max-w-none mb-8 prose-headings:text-gray-900 prose-p:text-gray-700 prose-p:leading-relaxed prose-li:text-gray-700 prose-strong:text-gray-900"
               dangerouslySetInnerHTML={{ __html: secondPart }}
@@ -180,7 +180,7 @@ export default async function EnPostPage({ params }: Props) {
               className="prose prose-lg max-w-none mb-8 prose-headings:text-gray-900 prose-p:text-gray-700 prose-p:leading-relaxed prose-li:text-gray-700 prose-strong:text-gray-900"
               dangerouslySetInnerHTML={{ __html: firstPart }}
             />
-            <AdUnit adSlot="2326647252" adLayout="in-article" className="my-8" />
+            <AdUnit adSlot="8294951272" className="my-8" />
             <div
               className="prose prose-lg max-w-none mb-8 prose-headings:text-gray-900 prose-p:text-gray-700 prose-p:leading-relaxed prose-li:text-gray-700 prose-strong:text-gray-900"
               dangerouslySetInnerHTML={{ __html: secondPart }}

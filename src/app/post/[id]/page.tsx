@@ -156,8 +156,8 @@ export default async function PostPage({ params }: Props) {
             className="prose prose-lg max-w-none mb-8 prose-headings:text-gray-900 prose-p:text-gray-700 prose-p:leading-relaxed prose-li:text-gray-700 prose-strong:text-gray-900"
             dangerouslySetInnerHTML={{ __html: firstPart }}
           />
-          {/* 포스트 1/3 지점 광고 - 인아티클 형식 */}
-          <AdUnit adSlot="2326647252" adLayout="in-article" className="my-8" />
+          {/* 포스트 1/3 지점 광고 (2326647252는 9월 이후 미노출이라 정상 단위로 교체) */}
+          <AdUnit adSlot="8294951272" className="my-8" />
           <div
             className="prose prose-lg max-w-none mb-8 prose-headings:text-gray-900 prose-p:text-gray-700 prose-p:leading-relaxed prose-li:text-gray-700 prose-strong:text-gray-900"
             dangerouslySetInnerHTML={{ __html: secondPart }}
@@ -173,8 +173,8 @@ export default async function PostPage({ params }: Props) {
             className="prose prose-lg max-w-none mb-8 prose-headings:text-gray-900 prose-p:text-gray-700 prose-p:leading-relaxed prose-li:text-gray-700 prose-strong:text-gray-900"
             dangerouslySetInnerHTML={{ __html: firstPart }}
           />
-          {/* 포스트 중간 광고 - 인아티클 형식 */}
-          <AdUnit adSlot="2326647252" adLayout="in-article" className="my-8" />
+          {/* 포스트 중간 광고 (2326647252는 9월 이후 미노출이라 정상 단위로 교체) */}
+          <AdUnit adSlot="8294951272" className="my-8" />
           <div
             className="prose prose-lg max-w-none mb-8 prose-headings:text-gray-900 prose-p:text-gray-700 prose-p:leading-relaxed prose-li:text-gray-700 prose-strong:text-gray-900"
             dangerouslySetInnerHTML={{ __html: secondPart }}
