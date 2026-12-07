@@ -69,6 +69,13 @@ export default function Header() {
                 >
                   {labels.recruitment}
                 </Link>
+
+                <Link
+                  href="/tools"
+                  className="text-gray-700 hover:text-blue-600 font-medium transition-colors"
+                >
+                  {labels.tools}
+                </Link>
               </>
             )}
 
@@ -169,6 +176,14 @@ export default function Header() {
                     onClick={() => setIsMenuOpen(false)}
                   >
                     {labels.recruitment}
+                  </Link>
+
+                  <Link
+                    href="/tools"
+                    className="px-4 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600 rounded-lg"
+                    onClick={() => setIsMenuOpen(false)}
+                  >
+                    {labels.tools}
                   </Link>
                 </>
               )}
